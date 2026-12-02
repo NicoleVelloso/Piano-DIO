@@ -1,2 +1,21 @@
-# Piano
- Criei um piano interativo usando HTML, CSS e JavaScript, que permite aos usuários tocar notas musicais diretamente na página. O piano é composto por teclas visíveis e responsivas, que podem ser clicadas ou acionadas através do teclado do computador. A cada tecla pressionada, um som correspondente é reproduzido, proporcionando uma experiência musical simples e divertida. O design foi feito com CSS, criando uma interface visualmente agradável, enquanto o JavaScript foi responsável pela interação e pela reprodução dos sons.
+# Piano Interativo
+
+Piano tocável no navegador. As teclas podem ser clicadas ou acionadas pelo teclado do computador, e cada uma reproduz a nota correspondente.
+
+Projeto desenvolvido durante bootcamp da DIO.
+
+## Tecnologias
+
+HTML5, CSS3 e JavaScript
+
+## Como executar
+
+Clone o repositório e abra o arquivo `index.html` no navegador.
+
+```bash
+git clone https://github.com/NicoleVelloso/Piano-DIO.git
+```
+
+## Autora
+
+Nicole Velloso · [LinkedIn](https://www.linkedin.com/in/nicole-v-509b85205)
